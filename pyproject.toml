@@ -1,0 +1,11 @@
+[project]
+name = "comfyui-krea2-visualref"
+version = "0.1.0"
+description = "Experimental Krea2 visual-token reference conditioning nodes for ComfyUI."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+

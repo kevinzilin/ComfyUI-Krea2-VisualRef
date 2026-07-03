@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+
+validation_outputs/
+validation_outputs_rerun/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
